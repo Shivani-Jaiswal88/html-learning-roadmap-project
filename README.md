@@ -4,8 +4,12 @@ Practicing HTML by building small projects to improve my HTML skills, understand
 
 ## Projects
 
-### 1. Single Page CV
+##1. Single Page CV
 A simple CV webpage built using HTML.
 
 **Project URL:**
 https://shivani-jaiswal88.github.io/html-learning-roadmap-project/single-page-cv-project/
+
+##2.Basic Website
+**Project URL:**
+https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Basic-website/index.html
