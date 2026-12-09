@@ -17,3 +17,7 @@ https://shivani-jaiswal88.github.io/html-learning-roadmap-project/single-page-cv
 **Project URL:**
 
 https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Basic-website/index.html
+
+###3. Pricing Comparison table
+**Project URL:**
+https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Pricing-comparison-table/
