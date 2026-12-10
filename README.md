@@ -23,3 +23,9 @@ https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Basic-website/
 **Project URL:**
 
 https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Pricing-comparison-table/
+
+###4.Blog Post Page
+
+**Project URL:**
+
+https://shivani-jaiswal88.github.io/html-learning-roadmap-project/Blog-Post-Page/
