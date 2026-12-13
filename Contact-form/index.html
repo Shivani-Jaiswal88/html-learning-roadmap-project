@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+
+<body>
+    <header>
+        <h1>Acme Support</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Help</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <hr>
+    <form action="">
+        <div class="form-group">
+            <h2>Contact Us</h2>
+            <p>Send us message and we will get back to you.</p>
+            <label for="name">Full Name</label>
+            <input type="text" name="name" id="name">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email">
+            <label for="sub">Subject</label>
+            <select name="choose" id="choose">
+                <option value="a">Choose a topic</option>
+                <option value="b">b</option>
+                <option value="c">c</option>
+            </select>
+            <label for="msg">Message</label>
+            <textarea name="text" id="text"></textarea>
+        </div>
+
+        <div class="bullet-group">
+            <p>How did you hear about us?</p>
+            <input type="radio" name="selection" value="search">
+                <label for="social">Search</label>
+            <input type="radio" name="source" value="Friend">
+               <label for="social">Friend</label>
+            <input type="radio" name="source" id="social" value="social">
+            <label for="social">Social media</label>
+            <input type="checkbox" name="updates" id="updates">
+            <label for="updates">Send me product updates</label>
+        </div>
+
+        <button>Send Message</button>
+    </form>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Acme Support</p>
+    </footer>
+</body>
+
+</html>
